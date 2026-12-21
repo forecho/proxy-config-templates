@@ -10,17 +10,6 @@ Shadowrocket / Surge / Clash Meta (mihomo) / Stash 四端通用的**基础分流
 
 > 上图是作者自己 Surge 里的效果，比模板多了券商、银行等几个私人分组；模板里的 `♻️ 自动选择` 对应图中的 `smart Group`。
 
-## 赞助
-
-<table>
-<tbody>
-<tr>
-<td width="180"><a href="https://vip.dd8008.com/"><img src="./assets/duoduoyun.png" alt="朵朵云加速" width="150"></a></td>
-<td>感谢 <a href="https://vip.dd8008.com/">朵朵云加速</a> 对本项目的赞助！朵朵云加速是一家主打<b>快速稳定</b>的机场，订阅地址填进本仓库的模板即可直接使用，不用再自己折腾分流。 👉 <a href="https://vip.dd8008.com/">https://vip.dd8008.com/</a></td>
-</tr>
-</tbody>
-</table>
-
 ## 文件说明
 
 | 客户端 | 文件 | 适用 App | 下载链接 |
